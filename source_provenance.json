@@ -1,0 +1,137 @@
+{
+  "main.py": {
+    "original_file": "main.py",
+    "original_sha256": "24de0109a53459bf889db09112edace2bb41f6cd0ab714bc400219ee4e2e4150",
+    "release_sha256": "e540bb0bf9014208d07752d3bc1c83c05a7afa2291bdca3c870a7412f5fb1d88"
+  },
+  "scheduler.py": {
+    "original_file": "scheduler.py",
+    "original_sha256": "87f557438bcd0c9e4b3e3cce05db411fa2b9a1aacb9b27576810b9461f5a4c92",
+    "release_sha256": "b7194a11b957968a08109031393222eae673c5453b8a1645987576da253aebe4"
+  },
+  "training_core.py": {
+    "original_file": "training_core.py",
+    "original_sha256": "925fc87f3de9dca3da12600d3057ef08a6a1af74eb107976051ccfb026e33fbb",
+    "release_sha256": "b8dc61dbc926229e565b163fbb403b7693bf923705ee1693d463e2f1e39be3d7"
+  },
+  "standard_env.py": {
+    "original_file": "standard_env.py",
+    "original_sha256": "71bcf032266d3b902b3c10cdf8d49329b0f2b47718450999c0168652981aaf1d",
+    "release_sha256": "71bcf032266d3b902b3c10cdf8d49329b0f2b47718450999c0168652981aaf1d"
+  },
+  "config.json": {
+    "original_file": "config.json",
+    "original_sha256": "40b11ec3c0ed1afb686d1747a026647fbe34b1e1d382808989fd7f4900017b6b",
+    "release_sha256": "40b11ec3c0ed1afb686d1747a026647fbe34b1e1d382808989fd7f4900017b6b"
+  },
+  "fresh_training.py": {
+    "original_file": "abc_fresh_pilot.py",
+    "original_sha256": "d91d73e09f31c94e2ff555d491232b151d3ceec99aca8679ce950ac183be35c8",
+    "release_sha256": "50d3a16cbc0bdf9c9422e73a25f52cac9979b8d7ea8960123afd12966f629e0f"
+  },
+  "native_monitor.py": {
+    "original_file": "pbrs_pilot_v2.py",
+    "original_sha256": "22a4ad97639c939b86105043a53f23169986aacf5769e11d9712cc6aa2d27f20",
+    "release_sha256": "d4749cd72caca5b8bb84e0d35abcdd393fd27c5d737cd06190151462a224ae95"
+  },
+  "bandits.py": {
+    "original_file": "fresh_paper_500k.py",
+    "original_sha256": "6a14b5916262d7d5aab48c2d87aab15caf9f5cfad3c1c27fc59d12d9234dbcaf",
+    "release_sha256": "7b6f8c115041c8d1bbb41284fc8a7bb775d73878482a9c7d66ef49731b5d8017"
+  },
+  "scenario.py": {
+    "original_file": "scenario_paper.py",
+    "original_sha256": "df2d1307804a7f6f7b9cff2901cf186768ed06802c8af74a18ccd00808c4aec3",
+    "release_sha256": "677a726f1842aa5df28fb829f046e88b428ec46c2d947863ab67734889b720a6"
+  },
+  "abc_tw_v2_final.py": {
+    "original_file": "abc_tw_v2_final.py",
+    "original_sha256": "801def84dee9c4c056f87ff67000b894a4dbb4583df99b7466ad1abbad19a3a1",
+    "release_sha256": "ff63cf7f9bdb9b5e758ce9b91d1c75f2fa646ae34a98ce6ed34fcfb21fbd3e48"
+  },
+  "run_main.py": {
+    "original_file": "fresh_paper_500k.py",
+    "original_sha256": "6a14b5916262d7d5aab48c2d87aab15caf9f5cfad3c1c27fc59d12d9234dbcaf",
+    "release_sha256": "ec6fb44f5365469083a833129efd662f0ad709d6e28009d35ceba3bec730f40b"
+  },
+  "run_extended.py": {
+    "original_file": "long_2m_experiment.py",
+    "original_sha256": "68d7c4a90b9ca5b5acdfbb1d57f5b73efb445380f2678b018831775d47ded4ce",
+    "release_sha256": "65b813714d5e4e3b0388698ab61d5fff114394f273db2e85810ad9247708d277"
+  },
+  "run_ablation.py": {
+    "original_file": "long_2m_experiment.py",
+    "original_sha256": "68d7c4a90b9ca5b5acdfbb1d57f5b73efb445380f2678b018831775d47ded4ce",
+    "release_sha256": "66e9b9e3caf6fef299ae0d2fb64d0ad0845de30b0e0d5873c24710b9d6ac46db"
+  },
+  "ablation/random_controls.py": {
+    "original_file": "long_2m_experiment.py",
+    "original_sha256": "68d7c4a90b9ca5b5acdfbb1d57f5b73efb445380f2678b018831775d47ded4ce",
+    "release_sha256": "81b7379148949252047bdd7a8cca97d650b024675e02af6ccf09264cbeb4f180"
+  },
+  "ablation/random_tr.py": {
+    "original_file": "fresh_paper_500k.py",
+    "original_sha256": "6a14b5916262d7d5aab48c2d87aab15caf9f5cfad3c1c27fc59d12d9234dbcaf",
+    "release_sha256": "1c09085b9fcfd6a32e7276ecfdd4b5a6f829a83c05013cf30475bff4d4789229"
+  },
+  "run_random_tr.py": {
+    "original_file": "fresh_paper_500k.py",
+    "original_sha256": "6a14b5916262d7d5aab48c2d87aab15caf9f5cfad3c1c27fc59d12d9234dbcaf",
+    "release_sha256": "e383672194806ec20d20197890a8004fe56ea6149beb89d2348b057144629ec9"
+  },
+  "test_mock.py": {
+    "original_file": "test_pipeline.py",
+    "original_sha256": "4fc885cf02469317079b5a21312ae6382d543c9f72bf5b5047c042c3547a91e2",
+    "release_sha256": "88d945d5ef0c741a4a331553a6ab5b4100c6797263234e22eab10032fd9277f0"
+  },
+  "upstream/buffers/rollout_storage.py": {
+    "original_file": "rollout_storage.py",
+    "original_sha256": "1f55a90ce1fb35dc85bed466fff19d847fd022dd504048c8c8394910e9deff73",
+    "release_sha256": "6bebc926e671d28ecce554797b6f932e894f5b15bf698406d9c18a3303a9ca3c"
+  },
+  "upstream/utils/reward_normalization_new.py": {
+    "original_file": "reward_normalization_new.py",
+    "original_sha256": "6467aea22303aea20b4770722b27acc03f1eb1742320444fd952678247e73e3c",
+    "release_sha256": "33c4f783993b763bf39d63b217d19d15a7c92e34275a448092c6bac8824f5e80"
+  },
+  "upstream/utils/transform_tools.py": {
+    "original_file": "transform_tools.py",
+    "original_sha256": "9c978079e303f8242b937f01b07b8119c585bb81c921236de76e9b8be9424e38",
+    "release_sha256": "d7d5dc6d6ed04c8e88df62c16f6d72525eaca5fac8b72a622cb114bb01397b10"
+  },
+  "upstream/utils/value_normalizers.py": {
+    "original_file": "value_normalizers.py",
+    "original_sha256": "8a42c51b044779abaa187179876e50e40e5288e5ae224d5c634cdf12173f7cba",
+    "release_sha256": "6256799d01e437d9fdce743c3beee31ea1d04ba9ed44c997afdecefcc6fe2b92"
+  },
+  "upstream/utils/scheduler.py": {
+    "original_file": "scheduler.py",
+    "original_sha256": "69cede792770be7c333b51992f72e5ae3473239ba6c0a4157c19ebc9e690f01d",
+    "release_sha256": "f99fb0f18452afffc41fbacd1fed53e192d845d1a05ccc7f04b1613a01c12efe"
+  },
+  "upstream/utils/env_tools.py": {
+    "original_file": "env_tools.py",
+    "original_sha256": "8ade0ca7b0201664dd5c6dbd9dac50d3e541f7ab1710861ea96684d0137e6703",
+    "release_sha256": "1db29b4aef2c3045b5317ec539a05c7aa6b70c6a9c7233f9e6a88fd3dd46914e"
+  },
+  "upstream/networks/mappo_nets.py": {
+    "original_file": "mappo_nets.py",
+    "original_sha256": "ac95ff2c7ddd7559f080ce867f79045cce3ee03da439cc1a0db0b6ba2daeba4d",
+    "release_sha256": "52b3933e91fbf0675d3d70b9b2b1cc4405985da382db637e6f197453e5db857e"
+  },
+  "upstream/algos/mappo.py": {
+    "original_file": "mappo.py",
+    "original_sha256": "2539fc2fb2359b96c4c2286ab80dde0cf4115d5ec11cc302026aa1dfadbbac2c",
+    "release_sha256": "9432d55e1519828e8eef148c0315ec229b358882a87a7a50f7d141da252693e2"
+  },
+  "upstream/algos/__init__.py": {
+    "original_file": "__init__.py",
+    "original_sha256": "1d771a74fbfc6e620e151cc07c42950065e2d4d5d3861048a2b1cbd648f333f6",
+    "release_sha256": "e6f2c7b1e25d1e310d9b8000525973b5e004ddbba56a611103f7a114a1e7e459"
+  },
+  "upstream/networks/modules/rnn.py": {
+    "original_file": "rnn.py",
+    "original_sha256": "6cc198da5e3231602c14c5bd3015bc37b4df0a2efd18d01213fc4a9a83f93f72",
+    "release_sha256": "ecada8a965be0df51ae1520cfc04daf7b0ddba78ca6ffce611c00a458b03a47c"
+  }
+}

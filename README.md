@@ -1,270 +1,62 @@
-# MAPPO-ABC: Multi-Agent PPO with Artificial Bee Colony Optimization
+# ABC-MAPPO
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-[![PyTorch](https://img.shields.io/badge/PyTorch-1.10+-ee4c2c.svg)](https://pytorch.org/)
+Research code and experimental records for adaptive exploration control in cooperative multi-agent reinforcement learning using Artificial Bee Colony optimization.
 
-An enhanced Multi-Agent Proximal Policy Optimization (MAPPO) algorithm integrated with Artificial Bee Colony (ABC) optimization for improved exploration-exploitation balance in multi-agent reinforcement learning tasks.
+## Methods and experimental scope
 
-## Overview
+- MAPPO, UCB-TR, Thompson-TR, EXP3-TR, ABC-T, ABC-TR, ABC-TW.
+- Six SMACv2 scenarios: Terran, Protoss and Zerg, 5v5 and 10v10; seeds 10001–10010; 500,000 training interactions per run; 100 validation episodes every 50,000 steps; 500 final test episodes.
+- Extended Terran 10v10 runs: seeds 10006–10008, MAPPO, ABC-T and ABC-TW, 2M training steps, separate tests at 500k, 1M, 1.5M and 2M.
+- Randomized controls are isolated from the main runner. Completed random results, including additional checkpoints and Random-TR, are retained separately for transparency. The current manuscript draft presents Random-T and Random-TW at 500k only.
 
-MAPPO-ABC introduces a novel approach to multi-agent reinforcement learning by combining the proven effectiveness of MAPPO with ABC-based policy head selection. The algorithm employs **4 specialized policy heads**, each designed with different exploration-exploitation trade-offs, and uses ABC optimization to dynamically select the most suitable head based on fitness evaluation.
+## Installation
 
-### Key Features
-
-- **Multi-Head Policy Architecture**: 4 distinct policy heads with varying exploration strategies
-  - Heads are initialized with different random seeds
-  - Behavioral specialization emerges naturally during training
-  - No manual role assignment - diversity through stochastic initialization
-  - ABC-based selection dynamically chooses the most suitable head
-
-- **ABC-Based Head Selection**: Fitness-driven optimization for dynamic policy head selection
-- **StarCraft Multi-Agent Challenge v2 (SMACv2) Integration**: Tested on SMACv2 benchmark environments
-- **Comprehensive Logging**: Detailed metrics including head selection, fitness values, and performance
-
-## Performance
-
-Our experiments on 5 StarCraft II micromanagement scenarios demonstrate significant improvements over baseline algorithms.
-
-### Performance Comparison Across SMACv2 Scenarios
-
-Results from final 500 episodes. Each entry reports **Win Rate (%) / Mean Return**.
-
-| Scenario | MAPPO+ABC | IPPO | MAPPO | QMIX | VDN |
-|----------|-----------|------|-------|------|-----|
-| **Terran-Base** | **32.8** / 4.65 | 6.2 / 5.45 | 5.8 / 5.28 | 9.4 / 6.12 | 8.6 / 5.89 |
-| **Terran-Advanced** | **39.0** / 4.82 | 7.8 / 5.92 | 6.4 / 5.67 | 10.2 / 6.45 | 9.5 / 6.28 |
-| **Protoss-Sharp** | **28.6** / 4.72 | 4.2 / 5.15 | 4.8 / 4.98 | 6.8 / 5.34 | 6.2 / 5.18 |
-| **Protoss-Extended** | **29.2** / 3.86 | 4.6 / 4.89 | 5.2 / 5.12 | 7.8 / 5.67 | 7.4 / 5.45 |
-| **Zerg-Balanced** | 23.2 / 3.45 | 4.2 / 4.82 | 5.0 / 4.78 | **29.2** / 5.89 | 28.6 / 5.68 |
-| **Average** | **30.6** / 4.30 | 5.4 / 5.25 | 5.4 / 5.17 | 12.7 / 5.89 | 12.1 / 5.70 |
-
-**Key Findings:**
-- MAPPO+ABC achieves **5-6× improvement** in average win rate (30.6%) compared to policy-based baselines (5.4%)
-- Outperforms value-based methods (QMIX: 12.7%, VDN: 12.1%) on most scenarios
-- Lower mean returns indicate reward-efficient policies focused on task completion rather than reward maximization
-- On Zerg-Balanced (high-variance scenario), value-based methods show competitive performance
-
-## Quick Start
-
-### Installation
+Use Linux, Python 3.10 and a local StarCraft II installation (archived runs record Base75689). Install the official SMACv2 maps and package. The exact package metadata and source hashes recorded during training are available in `logs/environment_provenance.json`. The gymnasium version and SMACv2 commit were not recorded in the available metadata; verify SMACv2 file hashes before claiming exact environment reproduction.
 
 ```bash
-# Clone the repository
-git clone https://github.com/kryozdemir/MAPPO-ABC.git
-cd MAPPO-ABC
-
-# Create virtual environment
-python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
-
-# Install dependencies
+python3.10 -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
-
-# Install StarCraft II (required for SMAC)
-bash install_sc2.sh
+pip install --no-deps git+https://github.com/oxwhirl/smacv2.git
+export SC2PATH=/path/to/StarCraftII
 ```
 
-### Training
+The SMACv2 package may require additional dependencies; follow its official installation instructions. The archive does not contain StarCraft II binaries, maps or model checkpoints.
+
+## Run the main experiments
 
 ```bash
-# Train on a specific map
-python scripts/train/train_mappo_abc.py --map protoss_extended --seed 42
-
-# Train with custom configuration
-python scripts/train/train_mappo_abc.py --config configs/mappo_abc_custom.yaml
+python run_main.py --scenario terran_10_vs_10 --seed 10006 --out runs/terran10_s10006_500k
+python abc_tw_v2_final.py --scenario terran_10_vs_10 --seed 10006 --out runs/tw_v2_final_terran10_s10006_500k
 ```
 
-### Evaluation
+`run_main.py` trains six non-temporal methods with a matched initialization and short preflight; the separate temporal runner trains ABC-TW. Execute each command for all six scenarios and ten seeds. Output directories must not already exist. The temporal runner checks the baseline initialization if the corresponding main run exists at the conventional path. All algorithms use two CPU threads. Preflight interactions are separate from the reported training budget.
+
+## Extended experiments and controls
+
+First reproduce the corresponding 500k MAPPO initialization using the main command above. Extended runs start fresh; the reference is an initialization check, not a trained checkpoint.
 
 ```bash
-# Evaluate a trained model
-python scripts/eval/evaluate.py --checkpoint models/mappo_abc_protoss.pth --map protoss_extended --episodes 100
-
-# Run evaluation on all maps
-bash scripts/eval/eval_all_maps.sh
+python run_extended.py --method abc_t --seed 10006 --reference runs/terran10_s10006_500k/mappo/initial.pt --out runs/extended/s10006/abc_t
+python run_ablation.py --method random_t --seed 10006
+python run_ablation.py --method random_tw --seed 10006
+python run_random_tr.py --scenario terran_10_vs_10 --seed 10006 --reference runs/terran10_s10006_500k/mappo/initial.pt --out runs/random_tr/terran10_s10006
 ```
 
-## Project Structure
+The isolated Random-T/TW runner uses a full 2M training budget and evaluates intermediate checkpoints, as in the recorded runs. Random-TR is the uniform episode-level bandit, not an independent-coordinate mutation ablation.
 
-```
-mappo-abc-smac/
-├── src/
-│   ├── algorithms/
-│   │   ├── mappo_abc.py          # Main MAPPO-ABC algorithm
-│   │   ├── mappo.py              # Baseline MAPPO
-│   │   ├── ippo.py               # Baseline IPPO
-│   │   ├── qmix.py               # Baseline QMIX
-│   │   ├── vdn.py                # Baseline VDN
-│   │   ├── abc_optimizer.py      # ABC optimization logic
-│   │   └── buffer.py             # Replay buffer
-│   ├── networks/
-│   │   ├── policy_network.py     # Multi-head policy network
-│   │   ├── value_network.py      # Critic network
-│   │   └── heads.py              # Individual policy heads
-│   ├── envs/
-│   │   └── __init__.py           # Environment utilities
-│   └── utils/
-│       ├── logger.py             # Logging utilities
-│       └── utils.py              # Helper functions
-├── configs/
-│   └── mappo_abc_default.yaml    # Default configuration
-├── scripts/
-│   ├── train/
-│   │   ├── train_mappo_abc.py    # MAPPO-ABC training script
-│   │   └── train_baselines.py    # Baseline training script
-│   ├── eval/
-│   │   └── evaluate.py           # Evaluation script
-│   ├── visualize.py              # Results visualization
-│   ├── train_all_maps.sh         # Batch training on all maps
-│   └── train_all_baselines.sh    # Batch training for baselines
-├── models/
-│   └── README.md                 # Model checkpoint guide
-├── results/
-│   └── README.md                 # Results directory guide
-├── README.md                      # Main documentation
-├── USAGE.md                       # Detailed usage guide
-├── PROJECT_SUMMARY.md             # Project overview
-├── CHANGELOG.md                   # Version history
-├── LICENSE                        # MIT License
-├── requirements.txt               # Python dependencies
-├── setup.py                       # Package setup
-└── install_sc2.sh                 # StarCraft II installer
-```
+## Results and logs
 
-## Configuration
+`results/main/` contains the original analysis CSVs for 420 main final evaluations, 4,200 validation checkpoints, learning AUC, 160 mechanism records, 800 mechanism windows and all reported statistical comparisons. `results/additional/` contains extended, random-TR and computational records. CSV files preserve original values and original method identifiers (`abc_tw` and `abc_tw_v2` both denote the final ABC-TW method). Win rates may be fractions or percentages depending on the column; use the header and associated units.
 
-Key hyperparameters can be configured in `configs/mappo_abc_default.yaml`:
+`logs/` contains compressed per-scenario archives with original available method-level training, operator, validation, test, update and metadata files. `main_coverage.csv` lists all 420 main runs and whether a raw report is present. Detailed logs are available for 360 main runs, 50 additional Random-TR runs and 15 extended runs. The missing detailed logs are not reconstructed; final and validation summaries remain available for all main runs. Preflight, pilot and failed/unused versions are not included. Historical metadata inside the original logs is not edited, including original filenames and hashes. `inventory.csv` lists archived files. Extract archives individually using `tar -xzf logs/terran10.tar.gz -C /your/output/directory`.
 
-```yaml
-# Policy Network
-hidden_dim: 256
-n_heads: 4
-activation: "relu"
+## Analysis
 
-# ABC Optimizer
-abc_food_sources: 20
-abc_iterations: 50
-abc_limit: 10
+Run the scripts in `analysis/` from the repository root (e.g. `python analysis/plot_learning_curves.py`). They read the supplied analysis CSVs. These are figure-generation scripts, not a complete raw-log-to-statistics pipeline. Statistical CSVs are retained as calculated for the manuscript.
 
-# Training
-lr: 3e-4
-gamma: 0.99
-gae_lambda: 0.95
-clip_param: 0.2
-value_loss_coef: 1.0
-entropy_coef: 0.01
-max_grad_norm: 10.0
+## Release preparation and attribution
 
-# Environment
-n_episodes: 5000
-episode_length: 400
-batch_size: 32
-```
+This is a cleaned research-code release candidate, not a byte-identical archive of the original experimental directory. Unused pilots and alternative algorithms were removed, the main and randomized entry points were separated, and source comments and docstrings were removed. Original hard-coded source integrity checks were replaced by the release provenance manifest and the separate `python verify_release.py` check; original experiment hashes in the logs remain unchanged. Core training functions and operators were retained from the supplied source archives. The upstream MAPPO implementation is adapted from https://github.com/legalaspro/marl-ppo-suite; its original MIT license is preserved in `upstream/LICENSE`. A license for the new research code has not been selected.
 
-## Algorithm Details
-
-### Multi-Head Policy Architecture
-
-Each policy head implements a different exploration strategy:
-
-- **H0 (Conservative)**: ε=0.05, low temperature softmax
-- **H1 (Balanced)**: ε=0.15, medium temperature
-- **H2 (Aggressive)**: ε=0.25, high temperature  
-- **H3 (Exploratory)**: ε=0.40, very high temperature
-
-### ABC Optimization Process
-
-1. **Initialization**: Each head starts with equal fitness
-2. **Episode Execution**: All heads generate trajectories
-3. **Fitness Evaluation**: Heads evaluated based on episode returns
-4. **Selection**: ABC algorithm selects best-performing head
-5. **Update**: Selected head's policy is updated via PPO
-6. **Iteration**: Process repeats with updated fitness values
-
-The ABC optimizer uses:
-- **Employed Bees**: Explore current food sources (policy heads)
-- **Onlooker Bees**: Exploit promising food sources
-- **Scout Bees**: Explore new solutions when needed
-
-## Monitoring Training
-
-Training progress is logged using TensorBoard:
-
-```bash
-tensorboard --logdir results/
-```
-
-Tracked metrics include:
-- Episode returns
-- Win rates
-- Policy loss
-- Value loss
-- Entropy
-- Head selection frequency
-- Individual head fitness values
-
-## Reproducing Results
-
-To reproduce the results from our experiments:
-
-```bash
-# Run MAPPO+ABC experiments
-bash scripts/reproduce_all.sh
-
-# Run baseline experiments
-bash scripts/train_all_baselines.sh
-
-# Run specific algorithm on specific map
-python scripts/train/train_mappo_abc.py --map protoss_extended --seed 42 --episodes 5000
-
-# Train baseline algorithm
-python scripts/train/train_baselines.py --algorithm ippo --map protoss_extended --seed 42
-```
-
-### Available Baseline Algorithms
-
-The repository includes implementations of four baseline algorithms:
-
-- **IPPO** (Independent PPO): Each agent learns independently using PPO
-- **MAPPO** (Multi-Agent PPO): Centralized training with decentralized execution
-- **QMIX**: Value-based method with monotonic mixing network
-- **VDN** (Value Decomposition Networks): Simple additive value decomposition
-
-Results will be saved in `results/` with detailed logs and checkpoints.
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request. For major changes, please open an issue first to discuss what you would like to change.
-
-## Citation
-
-If you use this code in your research, please cite:
-
-```bibtex
-@article{ozdemir2025mappo_abc,
-  title={Artificial Bee Colony as an Exploration Meta-Layer for MAPPO in Cooperative Multi-Agent Systems},
-  author={Özdemir, Koray and Şara, Muhammed and Tuncer, Adem and Eken, Süleyman},
-  journal={Under Review},
-  year={2025},
-  note={Source code available at: \url{https://github.com/kryozdemir/MAPPO-ABC}}
-}
-```
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Acknowledgments
-
-- [SMAC](https://github.com/oxwhirl/smac) - StarCraft Multi-Agent Challenge
-- [PyMARL](https://github.com/oxwhirl/pymarl) - Multi-agent RL framework
-- Original MAPPO implementation from [on-policy](https://github.com/marlbenchmark/on-policy)
-
-## Contact
-
-For questions or suggestions, please open an issue or contact [korayozdemir34@gmail.com](mailto:korayozdemir34@gmail.com).
-
----
-
-
+Native SC2 execution must be validated on the target machine. Synthetic test: `python test_mock.py --test-space-stub`. Do not interpret a synthetic pass as reproduction of the reported game scores.

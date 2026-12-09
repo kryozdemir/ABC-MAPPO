@@ -1,0 +1,421 @@
+scenario,seed,method,raw_report_available,origin
+terran_5_vs_5,10001,mappo,False,5v5 backup
+terran_5_vs_5,10001,abc_t,False,5v5 backup
+terran_5_vs_5,10001,abc_tr,False,5v5 backup
+terran_5_vs_5,10001,ucb_tr,False,5v5 backup
+terran_5_vs_5,10001,thompson_tr,False,5v5 backup
+terran_5_vs_5,10001,exp3_tr,False,5v5 backup
+terran_5_vs_5,10002,mappo,False,5v5 backup
+terran_5_vs_5,10002,abc_t,False,5v5 backup
+terran_5_vs_5,10002,abc_tr,False,5v5 backup
+terran_5_vs_5,10002,ucb_tr,False,5v5 backup
+terran_5_vs_5,10002,thompson_tr,False,5v5 backup
+terran_5_vs_5,10002,exp3_tr,False,5v5 backup
+terran_5_vs_5,10003,mappo,False,5v5 backup
+terran_5_vs_5,10003,abc_t,False,5v5 backup
+terran_5_vs_5,10003,abc_tr,False,5v5 backup
+terran_5_vs_5,10003,ucb_tr,False,5v5 backup
+terran_5_vs_5,10003,thompson_tr,False,5v5 backup
+terran_5_vs_5,10003,exp3_tr,False,5v5 backup
+terran_5_vs_5,10004,mappo,False,5v5 backup
+terran_5_vs_5,10004,abc_t,False,5v5 backup
+terran_5_vs_5,10004,abc_tr,False,5v5 backup
+terran_5_vs_5,10004,ucb_tr,False,5v5 backup
+terran_5_vs_5,10004,thompson_tr,False,5v5 backup
+terran_5_vs_5,10004,exp3_tr,False,5v5 backup
+terran_5_vs_5,10005,mappo,False,5v5 backup
+terran_5_vs_5,10005,abc_t,False,5v5 backup
+terran_5_vs_5,10005,abc_tr,False,5v5 backup
+terran_5_vs_5,10005,ucb_tr,False,5v5 backup
+terran_5_vs_5,10005,thompson_tr,False,5v5 backup
+terran_5_vs_5,10005,exp3_tr,False,5v5 backup
+protoss_5_vs_5,10001,mappo,True,5v5 backup
+protoss_5_vs_5,10001,abc_t,True,5v5 backup
+protoss_5_vs_5,10001,abc_tr,True,5v5 backup
+protoss_5_vs_5,10001,ucb_tr,True,5v5 backup
+protoss_5_vs_5,10001,thompson_tr,True,5v5 backup
+protoss_5_vs_5,10001,exp3_tr,True,5v5 backup
+protoss_5_vs_5,10002,mappo,True,5v5 backup
+protoss_5_vs_5,10002,abc_t,True,5v5 backup
+protoss_5_vs_5,10002,abc_tr,True,5v5 backup
+protoss_5_vs_5,10002,ucb_tr,True,5v5 backup
+protoss_5_vs_5,10002,thompson_tr,True,5v5 backup
+protoss_5_vs_5,10002,exp3_tr,True,5v5 backup
+protoss_5_vs_5,10003,mappo,True,5v5 backup
+protoss_5_vs_5,10003,abc_t,True,5v5 backup
+protoss_5_vs_5,10003,abc_tr,True,5v5 backup
+protoss_5_vs_5,10003,ucb_tr,True,5v5 backup
+protoss_5_vs_5,10003,thompson_tr,True,5v5 backup
+protoss_5_vs_5,10003,exp3_tr,True,5v5 backup
+protoss_5_vs_5,10004,mappo,True,5v5 backup
+protoss_5_vs_5,10004,abc_t,True,5v5 backup
+protoss_5_vs_5,10004,abc_tr,True,5v5 backup
+protoss_5_vs_5,10004,ucb_tr,True,5v5 backup
+protoss_5_vs_5,10004,thompson_tr,True,5v5 backup
+protoss_5_vs_5,10004,exp3_tr,True,5v5 backup
+protoss_5_vs_5,10005,mappo,True,5v5 backup
+protoss_5_vs_5,10005,abc_t,True,5v5 backup
+protoss_5_vs_5,10005,abc_tr,True,5v5 backup
+protoss_5_vs_5,10005,ucb_tr,True,5v5 backup
+protoss_5_vs_5,10005,thompson_tr,True,5v5 backup
+protoss_5_vs_5,10005,exp3_tr,True,5v5 backup
+zerg_5_vs_5,10001,mappo,False,5v5 backup
+zerg_5_vs_5,10001,abc_t,False,5v5 backup
+zerg_5_vs_5,10001,abc_tr,False,5v5 backup
+zerg_5_vs_5,10001,ucb_tr,False,5v5 backup
+zerg_5_vs_5,10001,thompson_tr,False,5v5 backup
+zerg_5_vs_5,10001,exp3_tr,False,5v5 backup
+zerg_5_vs_5,10002,mappo,False,5v5 backup
+zerg_5_vs_5,10002,abc_t,False,5v5 backup
+zerg_5_vs_5,10002,abc_tr,False,5v5 backup
+zerg_5_vs_5,10002,ucb_tr,False,5v5 backup
+zerg_5_vs_5,10002,thompson_tr,False,5v5 backup
+zerg_5_vs_5,10002,exp3_tr,False,5v5 backup
+zerg_5_vs_5,10003,mappo,False,5v5 backup
+zerg_5_vs_5,10003,abc_t,False,5v5 backup
+zerg_5_vs_5,10003,abc_tr,False,5v5 backup
+zerg_5_vs_5,10003,ucb_tr,False,5v5 backup
+zerg_5_vs_5,10003,thompson_tr,False,5v5 backup
+zerg_5_vs_5,10003,exp3_tr,False,5v5 backup
+zerg_5_vs_5,10004,mappo,False,5v5 backup
+zerg_5_vs_5,10004,abc_t,False,5v5 backup
+zerg_5_vs_5,10004,abc_tr,False,5v5 backup
+zerg_5_vs_5,10004,ucb_tr,False,5v5 backup
+zerg_5_vs_5,10004,thompson_tr,False,5v5 backup
+zerg_5_vs_5,10004,exp3_tr,False,5v5 backup
+zerg_5_vs_5,10005,mappo,False,5v5 backup
+zerg_5_vs_5,10005,abc_t,False,5v5 backup
+zerg_5_vs_5,10005,abc_tr,False,5v5 backup
+zerg_5_vs_5,10005,ucb_tr,False,5v5 backup
+zerg_5_vs_5,10005,thompson_tr,False,5v5 backup
+zerg_5_vs_5,10005,exp3_tr,False,5v5 backup
+zerg_5_vs_5,10003,abc_tw,True,runs/tw_v2_final_zerg5_s10003_500k/summary.csv
+protoss_5_vs_5,10010,mappo,True,runs/protoss5_s10010_500k/summary.csv
+protoss_5_vs_5,10010,abc_t,True,runs/protoss5_s10010_500k/summary.csv
+protoss_5_vs_5,10010,abc_tr,True,runs/protoss5_s10010_500k/summary.csv
+protoss_5_vs_5,10010,ucb_tr,True,runs/protoss5_s10010_500k/summary.csv
+protoss_5_vs_5,10010,thompson_tr,True,runs/protoss5_s10010_500k/summary.csv
+protoss_5_vs_5,10010,exp3_tr,True,runs/protoss5_s10010_500k/summary.csv
+protoss_5_vs_5,10009,abc_tw,True,runs/tw_v2_final_protoss5_s10009_500k/summary.csv
+zerg_10_vs_10,10002,mappo,True,runs/zerg10_s10002_500k/summary.csv
+zerg_10_vs_10,10002,abc_t,True,runs/zerg10_s10002_500k/summary.csv
+zerg_10_vs_10,10002,abc_tr,True,runs/zerg10_s10002_500k/summary.csv
+zerg_10_vs_10,10002,ucb_tr,True,runs/zerg10_s10002_500k/summary.csv
+zerg_10_vs_10,10002,thompson_tr,True,runs/zerg10_s10002_500k/summary.csv
+zerg_10_vs_10,10002,exp3_tr,True,runs/zerg10_s10002_500k/summary.csv
+terran_5_vs_5,10007,mappo,True,runs/terran5_s10007_500k/summary.csv
+terran_5_vs_5,10007,abc_t,True,runs/terran5_s10007_500k/summary.csv
+terran_5_vs_5,10007,abc_tr,True,runs/terran5_s10007_500k/summary.csv
+terran_5_vs_5,10007,ucb_tr,True,runs/terran5_s10007_500k/summary.csv
+terran_5_vs_5,10007,thompson_tr,True,runs/terran5_s10007_500k/summary.csv
+terran_5_vs_5,10007,exp3_tr,True,runs/terran5_s10007_500k/summary.csv
+terran_10_vs_10,10007,mappo,True,runs/terran10_s10007_500k/summary.csv
+terran_10_vs_10,10007,abc_t,True,runs/terran10_s10007_500k/summary.csv
+terran_10_vs_10,10007,abc_tr,True,runs/terran10_s10007_500k/summary.csv
+terran_10_vs_10,10007,ucb_tr,True,runs/terran10_s10007_500k/summary.csv
+terran_10_vs_10,10007,thompson_tr,True,runs/terran10_s10007_500k/summary.csv
+terran_10_vs_10,10007,exp3_tr,True,runs/terran10_s10007_500k/summary.csv
+zerg_10_vs_10,10005,mappo,True,runs/zerg10_s10005_500k/summary.csv
+zerg_10_vs_10,10005,abc_t,True,runs/zerg10_s10005_500k/summary.csv
+zerg_10_vs_10,10005,abc_tr,True,runs/zerg10_s10005_500k/summary.csv
+zerg_10_vs_10,10005,ucb_tr,True,runs/zerg10_s10005_500k/summary.csv
+zerg_10_vs_10,10005,thompson_tr,True,runs/zerg10_s10005_500k/summary.csv
+zerg_10_vs_10,10005,exp3_tr,True,runs/zerg10_s10005_500k/summary.csv
+terran_5_vs_5,10009,mappo,True,runs/terran5_s10009_500k/summary.csv
+terran_5_vs_5,10009,abc_t,True,runs/terran5_s10009_500k/summary.csv
+terran_5_vs_5,10009,abc_tr,True,runs/terran5_s10009_500k/summary.csv
+terran_5_vs_5,10009,ucb_tr,True,runs/terran5_s10009_500k/summary.csv
+terran_5_vs_5,10009,thompson_tr,True,runs/terran5_s10009_500k/summary.csv
+terran_5_vs_5,10009,exp3_tr,True,runs/terran5_s10009_500k/summary.csv
+protoss_10_vs_10,10004,abc_tw,True,runs/tw_v2_final_protoss10_s10004_500k/summary.csv
+zerg_5_vs_5,10008,abc_tw,True,runs/tw_v2_final_zerg5_s10008_500k/summary.csv
+protoss_10_vs_10,10010,mappo,True,runs/protoss10_s10010_500k/summary.csv
+protoss_10_vs_10,10010,abc_t,True,runs/protoss10_s10010_500k/summary.csv
+protoss_10_vs_10,10010,abc_tr,True,runs/protoss10_s10010_500k/summary.csv
+protoss_10_vs_10,10010,ucb_tr,True,runs/protoss10_s10010_500k/summary.csv
+protoss_10_vs_10,10010,thompson_tr,True,runs/protoss10_s10010_500k/summary.csv
+protoss_10_vs_10,10010,exp3_tr,True,runs/protoss10_s10010_500k/summary.csv
+zerg_10_vs_10,10010,mappo,True,runs/zerg10_s10010_500k/summary.csv
+zerg_10_vs_10,10010,abc_t,True,runs/zerg10_s10010_500k/summary.csv
+zerg_10_vs_10,10010,abc_tr,True,runs/zerg10_s10010_500k/summary.csv
+zerg_10_vs_10,10010,ucb_tr,True,runs/zerg10_s10010_500k/summary.csv
+zerg_10_vs_10,10010,thompson_tr,True,runs/zerg10_s10010_500k/summary.csv
+zerg_10_vs_10,10010,exp3_tr,True,runs/zerg10_s10010_500k/summary.csv
+protoss_10_vs_10,10008,mappo,True,runs/protoss10_s10008_500k/summary.csv
+protoss_10_vs_10,10008,abc_t,True,runs/protoss10_s10008_500k/summary.csv
+protoss_10_vs_10,10008,abc_tr,True,runs/protoss10_s10008_500k/summary.csv
+protoss_10_vs_10,10008,ucb_tr,True,runs/protoss10_s10008_500k/summary.csv
+protoss_10_vs_10,10008,thompson_tr,True,runs/protoss10_s10008_500k/summary.csv
+protoss_10_vs_10,10008,exp3_tr,True,runs/protoss10_s10008_500k/summary.csv
+protoss_5_vs_5,10002,abc_tw,True,runs/tw_v2_final_protoss5_s10002_500k/summary.csv
+zerg_10_vs_10,10008,abc_tw,True,runs/tw_v2_final_zerg10_s10008_500k/summary.csv
+protoss_10_vs_10,10007,mappo,True,runs/protoss10_s10007_500k/summary.csv
+protoss_10_vs_10,10007,abc_t,True,runs/protoss10_s10007_500k/summary.csv
+protoss_10_vs_10,10007,abc_tr,True,runs/protoss10_s10007_500k/summary.csv
+protoss_10_vs_10,10007,ucb_tr,True,runs/protoss10_s10007_500k/summary.csv
+protoss_10_vs_10,10007,thompson_tr,True,runs/protoss10_s10007_500k/summary.csv
+protoss_10_vs_10,10007,exp3_tr,True,runs/protoss10_s10007_500k/summary.csv
+protoss_5_vs_5,10006,mappo,True,runs/protoss5_s10006_500k/summary.csv
+protoss_5_vs_5,10006,abc_t,True,runs/protoss5_s10006_500k/summary.csv
+protoss_5_vs_5,10006,abc_tr,True,runs/protoss5_s10006_500k/summary.csv
+protoss_5_vs_5,10006,ucb_tr,True,runs/protoss5_s10006_500k/summary.csv
+protoss_5_vs_5,10006,thompson_tr,True,runs/protoss5_s10006_500k/summary.csv
+protoss_5_vs_5,10006,exp3_tr,True,runs/protoss5_s10006_500k/summary.csv
+protoss_10_vs_10,10003,abc_tw,True,runs/tw_v2_final_protoss10_s10003_500k/summary.csv
+zerg_10_vs_10,10001,mappo,True,runs/zerg10_s10001_500k/summary.csv
+zerg_10_vs_10,10001,abc_t,True,runs/zerg10_s10001_500k/summary.csv
+zerg_10_vs_10,10001,abc_tr,True,runs/zerg10_s10001_500k/summary.csv
+zerg_10_vs_10,10001,ucb_tr,True,runs/zerg10_s10001_500k/summary.csv
+zerg_10_vs_10,10001,thompson_tr,True,runs/zerg10_s10001_500k/summary.csv
+zerg_10_vs_10,10001,exp3_tr,True,runs/zerg10_s10001_500k/summary.csv
+zerg_5_vs_5,10009,abc_tw,True,runs/tw_v2_final_zerg5_s10009_500k/summary.csv
+terran_5_vs_5,10006,abc_tw,True,runs/tw_v2_final_terran5_s10006_500k/summary.csv
+protoss_5_vs_5,10005,abc_tw,True,runs/tw_v2_final_protoss5_s10005_500k/summary.csv
+terran_10_vs_10,10010,abc_tw,True,runs/tw_v2_final_terran10_s10010_500k/summary.csv
+zerg_5_vs_5,10004,abc_tw,True,runs/tw_v2_final_zerg5_s10004_500k/summary.csv
+terran_10_vs_10,10005,abc_tw,True,runs/tw_v2_final_terran10_s10005_500k/summary.csv
+terran_10_vs_10,10006,mappo,True,runs/terran10_s10006_500k/summary.csv
+terran_10_vs_10,10006,abc_t,True,runs/terran10_s10006_500k/summary.csv
+terran_10_vs_10,10006,abc_tr,True,runs/terran10_s10006_500k/summary.csv
+terran_10_vs_10,10006,ucb_tr,True,runs/terran10_s10006_500k/summary.csv
+terran_10_vs_10,10006,thompson_tr,True,runs/terran10_s10006_500k/summary.csv
+terran_10_vs_10,10006,exp3_tr,True,runs/terran10_s10006_500k/summary.csv
+zerg_5_vs_5,10001,abc_tw,True,runs/tw_v2_final_zerg5_s10001_500k/summary.csv
+zerg_10_vs_10,10008,mappo,True,runs/zerg10_s10008_500k/summary.csv
+zerg_10_vs_10,10008,abc_t,True,runs/zerg10_s10008_500k/summary.csv
+zerg_10_vs_10,10008,abc_tr,True,runs/zerg10_s10008_500k/summary.csv
+zerg_10_vs_10,10008,ucb_tr,True,runs/zerg10_s10008_500k/summary.csv
+zerg_10_vs_10,10008,thompson_tr,True,runs/zerg10_s10008_500k/summary.csv
+zerg_10_vs_10,10008,exp3_tr,True,runs/zerg10_s10008_500k/summary.csv
+zerg_5_vs_5,10002,abc_tw,True,runs/tw_v2_final_zerg5_s10002_500k/summary.csv
+protoss_5_vs_5,10008,abc_tw,True,runs/tw_v2_final_protoss5_s10008_500k/summary.csv
+terran_5_vs_5,10009,abc_tw,True,runs/tw_v2_final_terran5_s10009_500k/summary.csv
+terran_5_vs_5,10007,abc_tw,True,runs/tw_v2_final_terran5_s10007_500k/summary.csv
+terran_10_vs_10,10003,abc_tw,True,runs/tw_v2_final_terran10_s10003_500k/summary.csv
+protoss_5_vs_5,10010,abc_tw,True,runs/tw_v2_final_protoss5_s10010_500k/summary.csv
+terran_10_vs_10,10001,abc_tw,True,runs/tw_v2_final_terran10_s10001_500k/summary.csv
+protoss_5_vs_5,10001,abc_tw,True,runs/tw_v2_final_protoss5_s10001_500k/summary.csv
+zerg_5_vs_5,10010,abc_tw,True,runs/tw_v2_final_zerg5_s10010_500k/summary.csv
+protoss_5_vs_5,10003,abc_tw,True,runs/tw_v2_final_protoss5_s10003_500k/summary.csv
+zerg_10_vs_10,10009,mappo,True,runs/zerg10_s10009_500k/summary.csv
+zerg_10_vs_10,10009,abc_t,True,runs/zerg10_s10009_500k/summary.csv
+zerg_10_vs_10,10009,abc_tr,True,runs/zerg10_s10009_500k/summary.csv
+zerg_10_vs_10,10009,ucb_tr,True,runs/zerg10_s10009_500k/summary.csv
+zerg_10_vs_10,10009,thompson_tr,True,runs/zerg10_s10009_500k/summary.csv
+zerg_10_vs_10,10009,exp3_tr,True,runs/zerg10_s10009_500k/summary.csv
+terran_5_vs_5,10008,mappo,True,runs/terran5_s10008_500k/summary.csv
+terran_5_vs_5,10008,abc_t,True,runs/terran5_s10008_500k/summary.csv
+terran_5_vs_5,10008,abc_tr,True,runs/terran5_s10008_500k/summary.csv
+terran_5_vs_5,10008,ucb_tr,True,runs/terran5_s10008_500k/summary.csv
+terran_5_vs_5,10008,thompson_tr,True,runs/terran5_s10008_500k/summary.csv
+terran_5_vs_5,10008,exp3_tr,True,runs/terran5_s10008_500k/summary.csv
+protoss_10_vs_10,10003,mappo,True,runs/protoss10_s10003_500k/summary.csv
+protoss_10_vs_10,10003,abc_t,True,runs/protoss10_s10003_500k/summary.csv
+protoss_10_vs_10,10003,abc_tr,True,runs/protoss10_s10003_500k/summary.csv
+protoss_10_vs_10,10003,ucb_tr,True,runs/protoss10_s10003_500k/summary.csv
+protoss_10_vs_10,10003,thompson_tr,True,runs/protoss10_s10003_500k/summary.csv
+protoss_10_vs_10,10003,exp3_tr,True,runs/protoss10_s10003_500k/summary.csv
+protoss_10_vs_10,10002,mappo,True,runs/protoss10_s10002_500k/summary.csv
+protoss_10_vs_10,10002,abc_t,True,runs/protoss10_s10002_500k/summary.csv
+protoss_10_vs_10,10002,abc_tr,True,runs/protoss10_s10002_500k/summary.csv
+protoss_10_vs_10,10002,ucb_tr,True,runs/protoss10_s10002_500k/summary.csv
+protoss_10_vs_10,10002,thompson_tr,True,runs/protoss10_s10002_500k/summary.csv
+protoss_10_vs_10,10002,exp3_tr,True,runs/protoss10_s10002_500k/summary.csv
+protoss_10_vs_10,10009,abc_tw,True,runs/tw_v2_final_protoss10_s10009_500k/summary.csv
+protoss_10_vs_10,10005,mappo,True,runs/protoss10_s10005_500k/summary.csv
+protoss_10_vs_10,10005,abc_t,True,runs/protoss10_s10005_500k/summary.csv
+protoss_10_vs_10,10005,abc_tr,True,runs/protoss10_s10005_500k/summary.csv
+protoss_10_vs_10,10005,ucb_tr,True,runs/protoss10_s10005_500k/summary.csv
+protoss_10_vs_10,10005,thompson_tr,True,runs/protoss10_s10005_500k/summary.csv
+protoss_10_vs_10,10005,exp3_tr,True,runs/protoss10_s10005_500k/summary.csv
+terran_5_vs_5,10004,abc_tw,True,runs/tw_v2_final_terran5_s10004_500k/summary.csv
+terran_5_vs_5,10002,abc_tw,True,runs/tw_v2_final_terran5_s10002_500k/summary.csv
+terran_10_vs_10,10010,mappo,True,runs/terran10_s10010_500k/summary.csv
+terran_10_vs_10,10010,abc_t,True,runs/terran10_s10010_500k/summary.csv
+terran_10_vs_10,10010,abc_tr,True,runs/terran10_s10010_500k/summary.csv
+terran_10_vs_10,10010,ucb_tr,True,runs/terran10_s10010_500k/summary.csv
+terran_10_vs_10,10010,thompson_tr,True,runs/terran10_s10010_500k/summary.csv
+terran_10_vs_10,10010,exp3_tr,True,runs/terran10_s10010_500k/summary.csv
+protoss_10_vs_10,10006,abc_tw,True,runs/tw_v2_final_protoss10_s10006_500k/summary.csv
+protoss_5_vs_5,10009,mappo,True,runs/protoss5_s10009_500k/summary.csv
+protoss_5_vs_5,10009,abc_t,True,runs/protoss5_s10009_500k/summary.csv
+protoss_5_vs_5,10009,abc_tr,True,runs/protoss5_s10009_500k/summary.csv
+protoss_5_vs_5,10009,ucb_tr,True,runs/protoss5_s10009_500k/summary.csv
+protoss_5_vs_5,10009,thompson_tr,True,runs/protoss5_s10009_500k/summary.csv
+protoss_5_vs_5,10009,exp3_tr,True,runs/protoss5_s10009_500k/summary.csv
+terran_10_vs_10,10004,mappo,True,runs/terran10_s10004_500k/summary.csv
+terran_10_vs_10,10004,abc_t,True,runs/terran10_s10004_500k/summary.csv
+terran_10_vs_10,10004,abc_tr,True,runs/terran10_s10004_500k/summary.csv
+terran_10_vs_10,10004,ucb_tr,True,runs/terran10_s10004_500k/summary.csv
+terran_10_vs_10,10004,thompson_tr,True,runs/terran10_s10004_500k/summary.csv
+terran_10_vs_10,10004,exp3_tr,True,runs/terran10_s10004_500k/summary.csv
+protoss_5_vs_5,10004,abc_tw,True,runs/tw_v2_final_protoss5_s10004_500k/summary.csv
+protoss_10_vs_10,10006,mappo,True,runs/protoss10_s10006_500k/summary.csv
+protoss_10_vs_10,10006,abc_t,True,runs/protoss10_s10006_500k/summary.csv
+protoss_10_vs_10,10006,abc_tr,True,runs/protoss10_s10006_500k/summary.csv
+protoss_10_vs_10,10006,ucb_tr,True,runs/protoss10_s10006_500k/summary.csv
+protoss_10_vs_10,10006,thompson_tr,True,runs/protoss10_s10006_500k/summary.csv
+protoss_10_vs_10,10006,exp3_tr,True,runs/protoss10_s10006_500k/summary.csv
+terran_10_vs_10,10007,abc_tw,True,runs/tw_v2_final_terran10_s10007_500k/summary.csv
+zerg_5_vs_5,10006,abc_tw,True,runs/tw_v2_final_zerg5_s10006_500k/summary.csv
+zerg_10_vs_10,10003,abc_tw,True,runs/tw_v2_final_zerg10_s10003_500k/summary.csv
+terran_5_vs_5,10010,abc_tw,True,runs/tw_v2_final_terran5_s10010_500k/summary.csv
+protoss_5_vs_5,10007,abc_tw,True,runs/tw_v2_final_protoss5_s10007_500k/summary.csv
+terran_10_vs_10,10006,abc_tw,True,runs/tw_v2_final_terran10_s10006_500k/summary.csv
+zerg_10_vs_10,10007,mappo,True,runs/zerg10_s10007_500k/summary.csv
+zerg_10_vs_10,10007,abc_t,True,runs/zerg10_s10007_500k/summary.csv
+zerg_10_vs_10,10007,abc_tr,True,runs/zerg10_s10007_500k/summary.csv
+zerg_10_vs_10,10007,ucb_tr,True,runs/zerg10_s10007_500k/summary.csv
+zerg_10_vs_10,10007,thompson_tr,True,runs/zerg10_s10007_500k/summary.csv
+zerg_10_vs_10,10007,exp3_tr,True,runs/zerg10_s10007_500k/summary.csv
+zerg_5_vs_5,10008,mappo,True,runs/zerg5_s10008_500k/summary.csv
+zerg_5_vs_5,10008,abc_t,True,runs/zerg5_s10008_500k/summary.csv
+zerg_5_vs_5,10008,abc_tr,True,runs/zerg5_s10008_500k/summary.csv
+zerg_5_vs_5,10008,ucb_tr,True,runs/zerg5_s10008_500k/summary.csv
+zerg_5_vs_5,10008,thompson_tr,True,runs/zerg5_s10008_500k/summary.csv
+zerg_5_vs_5,10008,exp3_tr,True,runs/zerg5_s10008_500k/summary.csv
+zerg_10_vs_10,10002,abc_tw,True,runs/tw_v2_final_zerg10_s10002_500k/summary.csv
+protoss_5_vs_5,10006,abc_tw,True,runs/tw_v2_final_protoss5_s10006_500k/summary.csv
+protoss_10_vs_10,10001,mappo,True,runs/protoss10_s10001_500k/summary.csv
+protoss_10_vs_10,10001,abc_t,True,runs/protoss10_s10001_500k/summary.csv
+protoss_10_vs_10,10001,abc_tr,True,runs/protoss10_s10001_500k/summary.csv
+protoss_10_vs_10,10001,ucb_tr,True,runs/protoss10_s10001_500k/summary.csv
+protoss_10_vs_10,10001,thompson_tr,True,runs/protoss10_s10001_500k/summary.csv
+protoss_10_vs_10,10001,exp3_tr,True,runs/protoss10_s10001_500k/summary.csv
+terran_10_vs_10,10003,mappo,True,runs/terran10_s10003_500k/summary.csv
+terran_10_vs_10,10003,abc_t,True,runs/terran10_s10003_500k/summary.csv
+terran_10_vs_10,10003,abc_tr,True,runs/terran10_s10003_500k/summary.csv
+terran_10_vs_10,10003,ucb_tr,True,runs/terran10_s10003_500k/summary.csv
+terran_10_vs_10,10003,thompson_tr,True,runs/terran10_s10003_500k/summary.csv
+terran_10_vs_10,10003,exp3_tr,True,runs/terran10_s10003_500k/summary.csv
+protoss_5_vs_5,10007,mappo,True,runs/protoss5_s10007_500k/summary.csv
+protoss_5_vs_5,10007,abc_t,True,runs/protoss5_s10007_500k/summary.csv
+protoss_5_vs_5,10007,abc_tr,True,runs/protoss5_s10007_500k/summary.csv
+protoss_5_vs_5,10007,ucb_tr,True,runs/protoss5_s10007_500k/summary.csv
+protoss_5_vs_5,10007,thompson_tr,True,runs/protoss5_s10007_500k/summary.csv
+protoss_5_vs_5,10007,exp3_tr,True,runs/protoss5_s10007_500k/summary.csv
+zerg_10_vs_10,10006,mappo,True,runs/zerg10_s10006_500k/summary.csv
+zerg_10_vs_10,10006,abc_t,True,runs/zerg10_s10006_500k/summary.csv
+zerg_10_vs_10,10006,abc_tr,True,runs/zerg10_s10006_500k/summary.csv
+zerg_10_vs_10,10006,ucb_tr,True,runs/zerg10_s10006_500k/summary.csv
+zerg_10_vs_10,10006,thompson_tr,True,runs/zerg10_s10006_500k/summary.csv
+zerg_10_vs_10,10006,exp3_tr,True,runs/zerg10_s10006_500k/summary.csv
+terran_5_vs_5,10001,abc_tw,True,runs/tw_v2_final_terran5_s10001_500k/summary.csv
+protoss_10_vs_10,10008,abc_tw,True,runs/tw_v2_final_protoss10_s10008_500k/summary.csv
+terran_5_vs_5,10008,abc_tw,True,runs/tw_v2_final_terran5_s10008_500k/summary.csv
+terran_10_vs_10,10002,mappo,True,runs/terran10_s10002_500k/summary.csv
+terran_10_vs_10,10002,abc_t,True,runs/terran10_s10002_500k/summary.csv
+terran_10_vs_10,10002,abc_tr,True,runs/terran10_s10002_500k/summary.csv
+terran_10_vs_10,10002,ucb_tr,True,runs/terran10_s10002_500k/summary.csv
+terran_10_vs_10,10002,thompson_tr,True,runs/terran10_s10002_500k/summary.csv
+terran_10_vs_10,10002,exp3_tr,True,runs/terran10_s10002_500k/summary.csv
+terran_5_vs_5,10010,mappo,True,runs/terran5_s10010_500k/summary.csv
+terran_5_vs_5,10010,abc_t,True,runs/terran5_s10010_500k/summary.csv
+terran_5_vs_5,10010,abc_tr,True,runs/terran5_s10010_500k/summary.csv
+terran_5_vs_5,10010,ucb_tr,True,runs/terran5_s10010_500k/summary.csv
+terran_5_vs_5,10010,thompson_tr,True,runs/terran5_s10010_500k/summary.csv
+terran_5_vs_5,10010,exp3_tr,True,runs/terran5_s10010_500k/summary.csv
+protoss_10_vs_10,10004,mappo,True,runs/protoss10_s10004_500k/summary.csv
+protoss_10_vs_10,10004,abc_t,True,runs/protoss10_s10004_500k/summary.csv
+protoss_10_vs_10,10004,abc_tr,True,runs/protoss10_s10004_500k/summary.csv
+protoss_10_vs_10,10004,ucb_tr,True,runs/protoss10_s10004_500k/summary.csv
+protoss_10_vs_10,10004,thompson_tr,True,runs/protoss10_s10004_500k/summary.csv
+protoss_10_vs_10,10004,exp3_tr,True,runs/protoss10_s10004_500k/summary.csv
+terran_10_vs_10,10004,abc_tw,True,runs/tw_v2_final_terran10_s10004_500k/summary.csv
+zerg_10_vs_10,10007,abc_tw,True,runs/tw_v2_final_zerg10_s10007_500k/summary.csv
+terran_10_vs_10,10002,abc_tw,True,runs/tw_v2_final_terran10_s10002_500k/summary.csv
+zerg_5_vs_5,10006,mappo,True,runs/zerg5_s10006_500k/summary.csv
+zerg_5_vs_5,10006,abc_t,True,runs/zerg5_s10006_500k/summary.csv
+zerg_5_vs_5,10006,abc_tr,True,runs/zerg5_s10006_500k/summary.csv
+zerg_5_vs_5,10006,ucb_tr,True,runs/zerg5_s10006_500k/summary.csv
+zerg_5_vs_5,10006,thompson_tr,True,runs/zerg5_s10006_500k/summary.csv
+zerg_5_vs_5,10006,exp3_tr,True,runs/zerg5_s10006_500k/summary.csv
+protoss_10_vs_10,10010,abc_tw,True,runs/tw_v2_final_protoss10_s10010_500k/summary.csv
+zerg_5_vs_5,10010,mappo,True,runs/zerg5_s10010_500k/summary.csv
+zerg_5_vs_5,10010,abc_t,True,runs/zerg5_s10010_500k/summary.csv
+zerg_5_vs_5,10010,abc_tr,True,runs/zerg5_s10010_500k/summary.csv
+zerg_5_vs_5,10010,ucb_tr,True,runs/zerg5_s10010_500k/summary.csv
+zerg_5_vs_5,10010,thompson_tr,True,runs/zerg5_s10010_500k/summary.csv
+zerg_5_vs_5,10010,exp3_tr,True,runs/zerg5_s10010_500k/summary.csv
+zerg_10_vs_10,10003,mappo,True,runs/zerg10_s10003_500k/summary.csv
+zerg_10_vs_10,10003,abc_t,True,runs/zerg10_s10003_500k/summary.csv
+zerg_10_vs_10,10003,abc_tr,True,runs/zerg10_s10003_500k/summary.csv
+zerg_10_vs_10,10003,ucb_tr,True,runs/zerg10_s10003_500k/summary.csv
+zerg_10_vs_10,10003,thompson_tr,True,runs/zerg10_s10003_500k/summary.csv
+zerg_10_vs_10,10003,exp3_tr,True,runs/zerg10_s10003_500k/summary.csv
+zerg_5_vs_5,10005,abc_tw,True,runs/tw_v2_final_zerg5_s10005_500k/summary.csv
+terran_10_vs_10,10001,mappo,True,runs/terran10_s10001_500k/summary.csv
+terran_10_vs_10,10001,abc_t,True,runs/terran10_s10001_500k/summary.csv
+terran_10_vs_10,10001,abc_tr,True,runs/terran10_s10001_500k/summary.csv
+terran_10_vs_10,10001,ucb_tr,True,runs/terran10_s10001_500k/summary.csv
+terran_10_vs_10,10001,thompson_tr,True,runs/terran10_s10001_500k/summary.csv
+terran_10_vs_10,10001,exp3_tr,True,runs/terran10_s10001_500k/summary.csv
+zerg_10_vs_10,10010,abc_tw,True,runs/tw_v2_final_zerg10_s10010_500k/summary.csv
+protoss_10_vs_10,10002,abc_tw,True,runs/tw_v2_final_protoss10_s10002_500k/summary.csv
+terran_10_vs_10,10009,mappo,True,runs/terran10_s10009_500k/summary.csv
+terran_10_vs_10,10009,abc_t,True,runs/terran10_s10009_500k/summary.csv
+terran_10_vs_10,10009,abc_tr,True,runs/terran10_s10009_500k/summary.csv
+terran_10_vs_10,10009,ucb_tr,True,runs/terran10_s10009_500k/summary.csv
+terran_10_vs_10,10009,thompson_tr,True,runs/terran10_s10009_500k/summary.csv
+terran_10_vs_10,10009,exp3_tr,True,runs/terran10_s10009_500k/summary.csv
+protoss_10_vs_10,10005,abc_tw,True,runs/tw_v2_final_protoss10_s10005_500k/summary.csv
+zerg_10_vs_10,10009,abc_tw,True,runs/tw_v2_final_zerg10_s10009_500k/summary.csv
+zerg_10_vs_10,10004,abc_tw,True,runs/tw_v2_final_zerg10_s10004_500k/summary.csv
+zerg_10_vs_10,10006,abc_tw,True,runs/tw_v2_final_zerg10_s10006_500k/summary.csv
+zerg_5_vs_5,10009,mappo,True,runs/zerg5_s10009_500k/summary.csv
+zerg_5_vs_5,10009,abc_t,True,runs/zerg5_s10009_500k/summary.csv
+zerg_5_vs_5,10009,abc_tr,True,runs/zerg5_s10009_500k/summary.csv
+zerg_5_vs_5,10009,ucb_tr,True,runs/zerg5_s10009_500k/summary.csv
+zerg_5_vs_5,10009,thompson_tr,True,runs/zerg5_s10009_500k/summary.csv
+zerg_5_vs_5,10009,exp3_tr,True,runs/zerg5_s10009_500k/summary.csv
+protoss_10_vs_10,10001,abc_tw,True,runs/tw_v2_final_protoss10_s10001_500k/summary.csv
+protoss_10_vs_10,10009,mappo,True,runs/protoss10_s10009_500k/summary.csv
+protoss_10_vs_10,10009,abc_t,True,runs/protoss10_s10009_500k/summary.csv
+protoss_10_vs_10,10009,abc_tr,True,runs/protoss10_s10009_500k/summary.csv
+protoss_10_vs_10,10009,ucb_tr,True,runs/protoss10_s10009_500k/summary.csv
+protoss_10_vs_10,10009,thompson_tr,True,runs/protoss10_s10009_500k/summary.csv
+protoss_10_vs_10,10009,exp3_tr,True,runs/protoss10_s10009_500k/summary.csv
+protoss_5_vs_5,10008,mappo,True,runs/protoss5_s10008_500k/summary.csv
+protoss_5_vs_5,10008,abc_t,True,runs/protoss5_s10008_500k/summary.csv
+protoss_5_vs_5,10008,abc_tr,True,runs/protoss5_s10008_500k/summary.csv
+protoss_5_vs_5,10008,ucb_tr,True,runs/protoss5_s10008_500k/summary.csv
+protoss_5_vs_5,10008,thompson_tr,True,runs/protoss5_s10008_500k/summary.csv
+protoss_5_vs_5,10008,exp3_tr,True,runs/protoss5_s10008_500k/summary.csv
+protoss_10_vs_10,10007,abc_tw,True,runs/tw_v2_final_protoss10_s10007_500k/summary.csv
+terran_5_vs_5,10003,abc_tw,True,runs/tw_v2_final_terran5_s10003_500k/summary.csv
+terran_10_vs_10,10009,abc_tw,True,runs/tw_v2_final_terran10_s10009_500k/summary.csv
+zerg_10_vs_10,10001,abc_tw,True,runs/tw_v2_final_zerg10_s10001_500k/summary.csv
+zerg_5_vs_5,10007,abc_tw,True,runs/tw_v2_final_zerg5_s10007_500k/summary.csv
+terran_10_vs_10,10008,mappo,True,runs/terran10_s10008_500k/summary.csv
+terran_10_vs_10,10008,abc_t,True,runs/terran10_s10008_500k/summary.csv
+terran_10_vs_10,10008,abc_tr,True,runs/terran10_s10008_500k/summary.csv
+terran_10_vs_10,10008,ucb_tr,True,runs/terran10_s10008_500k/summary.csv
+terran_10_vs_10,10008,thompson_tr,True,runs/terran10_s10008_500k/summary.csv
+terran_10_vs_10,10008,exp3_tr,True,runs/terran10_s10008_500k/summary.csv
+terran_5_vs_5,10006,mappo,True,runs/terran5_s10006_500k/summary.csv
+terran_5_vs_5,10006,abc_t,True,runs/terran5_s10006_500k/summary.csv
+terran_5_vs_5,10006,abc_tr,True,runs/terran5_s10006_500k/summary.csv
+terran_5_vs_5,10006,ucb_tr,True,runs/terran5_s10006_500k/summary.csv
+terran_5_vs_5,10006,thompson_tr,True,runs/terran5_s10006_500k/summary.csv
+terran_5_vs_5,10006,exp3_tr,True,runs/terran5_s10006_500k/summary.csv
+zerg_10_vs_10,10005,abc_tw,True,runs/tw_v2_final_zerg10_s10005_500k/summary.csv
+terran_5_vs_5,10005,abc_tw,True,runs/tw_v2_final_terran5_s10005_500k/summary.csv
+zerg_5_vs_5,10007,mappo,True,runs/zerg5_s10007_500k/summary.csv
+zerg_5_vs_5,10007,abc_t,True,runs/zerg5_s10007_500k/summary.csv
+zerg_5_vs_5,10007,abc_tr,True,runs/zerg5_s10007_500k/summary.csv
+zerg_5_vs_5,10007,ucb_tr,True,runs/zerg5_s10007_500k/summary.csv
+zerg_5_vs_5,10007,thompson_tr,True,runs/zerg5_s10007_500k/summary.csv
+zerg_5_vs_5,10007,exp3_tr,True,runs/zerg5_s10007_500k/summary.csv
+zerg_10_vs_10,10004,mappo,True,runs/zerg10_s10004_500k/summary.csv
+zerg_10_vs_10,10004,abc_t,True,runs/zerg10_s10004_500k/summary.csv
+zerg_10_vs_10,10004,abc_tr,True,runs/zerg10_s10004_500k/summary.csv
+zerg_10_vs_10,10004,ucb_tr,True,runs/zerg10_s10004_500k/summary.csv
+zerg_10_vs_10,10004,thompson_tr,True,runs/zerg10_s10004_500k/summary.csv
+zerg_10_vs_10,10004,exp3_tr,True,runs/zerg10_s10004_500k/summary.csv
+terran_10_vs_10,10008,abc_tw,True,runs/tw_v2_final_terran10_s10008_500k/summary.csv
+terran_10_vs_10,10005,mappo,True,runs/terran10_s10005_500k/summary.csv
+terran_10_vs_10,10005,abc_t,True,runs/terran10_s10005_500k/summary.csv
+terran_10_vs_10,10005,abc_tr,True,runs/terran10_s10005_500k/summary.csv
+terran_10_vs_10,10005,ucb_tr,True,runs/terran10_s10005_500k/summary.csv
+terran_10_vs_10,10005,thompson_tr,True,runs/terran10_s10005_500k/summary.csv
+terran_10_vs_10,10005,exp3_tr,True,runs/terran10_s10005_500k/summary.csv
