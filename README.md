@@ -140,8 +140,4 @@ The isolated Random-T/TW runner uses a full 2M training budget and evaluates int
 
 Run the scripts in `analysis/` from the repository root (e.g. `python analysis/plot_learning_curves.py`). They read the supplied analysis CSVs. These are figure-generation scripts, not a complete raw-log-to-statistics pipeline. Statistical CSVs are retained as calculated for the manuscript.
 
-## Release preparation and attribution
-
-This is a cleaned research-code release candidate, not a byte-identical archive of the original experimental directory. Unused pilots and alternative algorithms were removed, the main and randomized entry points were separated, and source comments and docstrings were removed. Original hard-coded source integrity checks were replaced by the release provenance manifest and the separate `python verify_release.py` check; original experiment hashes in the logs remain unchanged. Core training functions and operators were retained from the supplied source archives. The upstream MAPPO implementation is adapted from https://github.com/legalaspro/marl-ppo-suite; its original MIT license is preserved in `upstream/LICENSE`. See the repository-level `LICENSE` and the upstream license in `upstream/LICENSE` for licensing information.
-
 Native SC2 execution must be validated on the target machine. Synthetic test: `python test_mock.py --test-space-stub`. Do not interpret a synthetic pass as reproduction of the reported game scores.
