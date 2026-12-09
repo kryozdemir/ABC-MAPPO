@@ -6,6 +6,14 @@ Research implementation and experimental data accompanying **Artificial Bee Colo
 
 ABC-MAPPO integrates Artificial Bee Colony (ABC) optimization into Multi-Agent Proximal Policy Optimization (MAPPO) as an online exploration controller under centralized training with decentralized execution (CTDE). It adapts action-sampling temperatures using feedback from ordinary training episodes, without additional search-specific environment interactions or policy networks. The shared recurrent actor, centralized recurrent critic, and PPO training budget are preserved. Temperatures used during rollout collection are reused in PPO updates.
 
+## System architecture
+
+<p align="center">
+  <img src="figures/ABC_MAPPO_architecture.png" alt="ABC-MAPPO architecture showing the ABC exploration controller, shared recurrent actor, centralized critic and PPO update" width="950">
+</p>
+
+*Architecture of ABC-MAPPO. The controller uses raw episodic returns to adapt action-sampling temperatures while the shared recurrent actor and centralized critic retain the original PPO learning mechanism.*
+
 ## Overview
 
 | Method | Exploration control |
@@ -45,6 +53,14 @@ Six SMACv2 scenarios, seven methods and ten matched training seeds per method–
 | ABC-T | 11.251 ± 0.420 | 14.880 ± 0.408 | 12.441 ± 0.377 | **12.111 ± 0.216** | **14.978 ± 0.349** | **14.077 ± 0.444** |
 | ABC-TR | 11.218 ± 0.416 | 15.026 ± 0.234 | 12.571 ± 0.613 | 11.797 ± 0.327 | 14.921 ± 0.409 | 13.972 ± 0.631 |
 | ABC-TW | **11.405 ± 0.187** | 14.849 ± 0.391 | 12.579 ± 0.554 | 11.767 ± 0.351 | 14.932 ± 0.377 | 13.755 ± 0.717 |
+
+### Validation learning curves
+
+<p align="center">
+  <img src="figures/learning_curves_win_rate.png" alt="Mean validation win-rate curves for seven methods across six SMACv2 scenarios" width="950">
+</p>
+
+*Mean validation win rate across ten training seeds, evaluated every 50,000 environment steps: (a) Terran 5v5, (b) Protoss 5v5, (c) Zerg 5v5, (d) Terran 10v10, (e) Protoss 10v10, and (f) Zerg 10v10. These intermediate validation results are distinct from the final 500-episode test results above.*
 
 ### Findings
 
