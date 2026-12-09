@@ -81,7 +81,7 @@ If you use this implementation, experimental data or exploration-control approac
   author = {Özdemir, Koray and Şara, Muhammed and Tuncer, Adem and Eken, Süleyman},
   title  = {Artificial Bee Colony as an Exploration Meta-Layer for MAPPO in Cooperative Multi-Agent Systems},
   note   = {Manuscript and associated research code},
-  url    = {https://github.com/kryozdemir/MAPPO-ABC}
+  url    = {https://github.com/kryozdemir/ABC-MAPPO}
 }
 ```
 
